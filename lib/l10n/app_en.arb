@@ -1,0 +1,185 @@
+{
+  "@@locale": "en",
+  "appName": "Openness Government",
+  "@appName": {
+    "description": "The application name"
+  },
+  "appTagline": "Connecting Government and People",
+  "@appTagline": {
+    "description": "The application tagline"
+  },
+  
+  "home": "Home",
+  "achievements": "Achievements",
+  "requests": "Requests",
+  "profile": "Profile",
+  
+  "governmentAchievements": "Government Achievements",
+  "viewAll": "View All",
+  "noAchievementsYet": "No achievements yet",
+  "noAchievementsDesc": "Government achievements will appear here",
+  
+  "peopleRequests": "People's Requests",
+  "noPeopleRequests": "No requests yet",
+  "noPeopleRequestsDesc": "People's requests will appear here",
+  
+  "createRequest": "Create Request",
+  "myRequests": "My Requests",
+  "allRequests": "All Requests",
+  "popularRequests": "Popular Requests",
+  
+  "title": "Title",
+  "titleHint": "Enter request title",
+  "titleRequired": "Title is required",
+  
+  "description": "Description",
+  "descriptionHint": "Describe your request in detail...",
+  "descriptionRequired": "Description is required",
+  
+  "category": "Category",
+  "selectCategory": "Select Category",
+  "categoryRequired": "Category is required",
+  
+  "location": "Location",
+  "locationHint": "Enter location (optional)",
+  
+  "addImages": "Add Images",
+  "addImagesHint": "Upload images to support your request (optional)",
+  
+  "submitRequest": "Submit Request",
+  "submittingRequest": "Submitting...",
+  "requestSubmitted": "Request submitted successfully!",
+  "requestSubmittedDesc": "Your request has been submitted and will be reviewed by the government.",
+  
+  "signIn": "Sign In",
+  "signInWithEmail": "Sign in with Email",
+  "signInRequired": "Sign in required",
+  "signInToCreateRequest": "Please sign in to create a request",
+  "signInToViewProfile": "Please sign in to view your profile",
+  "signOut": "Sign Out",
+  
+  "email": "Email",
+  "emailHint": "Enter your email",
+  "emailRequired": "Email is required",
+  "emailInvalid": "Please enter a valid email",
+  
+  "password": "Password",
+  "passwordHint": "Enter your password",
+  "passwordRequired": "Password is required",
+  "passwordTooShort": "Password must be at least 6 characters",
+  
+  "confirmPassword": "Confirm Password",
+  "passwordsNotMatch": "Passwords do not match",
+  
+  "createAccount": "Create Account",
+  "dontHaveAccount": "Don't have an account?",
+  "alreadyHaveAccount": "Already have an account?",
+  "signUp": "Sign Up",
+  
+  "fullName": "Full Name",
+  "fullNameHint": "Enter your full name",
+  "fullNameRequired": "Full name is required",
+  
+  "phoneNumber": "Phone Number",
+  "phoneNumberHint": "Enter your phone number",
+  
+  "status": "Status",
+  "pending": "Pending",
+  "inProgress": "In Progress",
+  "completed": "Completed",
+  "rejected": "Rejected",
+  
+  "postedBy": "Posted by",
+  "postedOn": "Posted on",
+  "updatedOn": "Updated on",
+  
+  "support": "Support",
+  "supports": "Supports",
+  "supportThis": "Support This",
+  "unsupport": "Unsupport",
+  "youSupported": "You supported this",
+  
+  "comments": "Comments",
+  "addComment": "Add a comment...",
+  "postComment": "Post",
+  "noComments": "No comments yet",
+  "beFirstToComment": "Be the first to comment",
+  
+  "details": "Details",
+  "viewDetails": "View Details",
+  
+  "searchRequests": "Search requests...",
+  "searchAchievements": "Search achievements...",
+  "filter": "Filter",
+  "sortBy": "Sort By",
+  
+  "categories": "Categories",
+  "infrastructure": "Infrastructure",
+  "education": "Education",
+  "healthcare": "Healthcare",
+  "environment": "Environment",
+  "security": "Security",
+  "economy": "Economy",
+  "social": "Social",
+  "other": "Other",
+  
+  "recent": "Recent",
+  "mostSupported": "Most Supported",
+  "oldest": "Oldest",
+  
+  "loading": "Loading...",
+  "error": "Error",
+  "retry": "Retry",
+  "cancel": "Cancel",
+  "save": "Save",
+  "delete": "Delete",
+  "edit": "Edit",
+  "ok": "OK",
+  "close": "Close",
+  
+  "language": "Language",
+  "english": "English",
+  "khmer": "Khmer",
+  "switchLanguage": "Switch Language",
+  
+  "settings": "Settings",
+  "aboutUs": "About Us",
+  "privacyPolicy": "Privacy Policy",
+  "termsOfService": "Terms of Service",
+  "contactUs": "Contact Us",
+  
+  "darkMode": "Dark Mode",
+  "lightMode": "Light Mode",
+  
+  "achievementDetails": "Achievement Details",
+  "requestDetails": "Request Details",
+  
+  "adminPanel": "Admin Panel",
+  "manageAchievements": "Manage Achievements",
+  "manageRequests": "Manage Requests",
+  "manageUsers": "Manage Users",
+  
+  "addAchievement": "Add Achievement",
+  "editAchievement": "Edit Achievement",
+  "deleteAchievement": "Delete Achievement",
+  "achievementAdded": "Achievement added successfully",
+  "achievementUpdated": "Achievement updated successfully",
+  "achievementDeleted": "Achievement deleted successfully",
+  
+  "updateStatus": "Update Status",
+  "statusUpdated": "Status updated successfully",
+  
+  "images": "Images",
+  "uploadImages": "Upload Images",
+  
+  "requiredField": "This field is required",
+  
+  "confirmDelete": "Confirm Delete",
+  "confirmDeleteDesc": "Are you sure you want to delete this?",
+  
+  "noDataAvailable": "No data available",
+  
+  "government": "Government",
+  "people": "People"
+}
+

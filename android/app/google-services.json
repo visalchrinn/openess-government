@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "322200377379",
+    "project_id": "openess",
+    "storage_bucket": "openess.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322200377379:android:2fae0133593f7cfe373996",
+        "android_client_info": {
+          "package_name": "com.example.openess"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIVEw9oPbqtMFV_SkAsDUSajoKZ77eVjk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

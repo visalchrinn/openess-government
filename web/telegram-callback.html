@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Telegram Auth</title></head>
+<body>
+<script>
+  (function() {
+    try {
+      var result = null;
+
+      // 1. Check query string: ?tgAuthResult=...
+      var query = new URLSearchParams(window.location.search);
+      result = query.get('tgAuthResult');
+
+      // 2. Fallback: check hash fragment: #tgAuthResult=...
+      if (!result && window.location.hash) {
+        var hash = new URLSearchParams(window.location.hash.slice(1));
+        result = hash.get('tgAuthResult');
+      }
+
+      console.log('[TG Callback] tgAuthResult:', result ? result.substring(0, 30) + '...' : 'NOT FOUND');
+      console.log('[TG Callback] opener:', window.opener ? 'present' : 'null');
+      console.log('[TG Callback] origin:', window.location.origin);
+
+      if (result && window.opener) {
+        window.opener.postMessage(
+          { type: 'telegram_auth_result', tgAuthResult: result },
+          window.location.origin
+        );
+        console.log('[TG Callback] postMessage sent');
+      } else if (!result) {
+        console.error('[TG Callback] No tgAuthResult found in URL');
+      } else if (!window.opener) {
+        console.error('[TG Callback] No opener window available');
+      }
+    } catch (e) {
+      console.error('[TG Callback] Error:', e);
+    } finally {
+      setTimeout(function() { window.close(); }, 300);
+    }
+  })();
+</script>
+<p style="font-family:sans-serif;text-align:center;margin-top:40px;color:#666">
+  Completing sign in... this window will close automatically.
+</p>
+</body>
+</html>
+

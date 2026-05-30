@@ -1,0 +1,179 @@
+{
+  "@@locale": "km",
+  "appName": "រដ្ឋាភិបាលបើកចំហ",
+  "appTagline": "ភ្ជាប់រដ្ឋាភិបាល និងប្រជាពលរដ្ឋ",
+  
+  "home": "ទំព័រដើម",
+  "achievements": "សមិទ្ធផល",
+  "requests": "សំណើ",
+  "profile": "ប្រវត្តិរូប",
+  
+  "governmentAchievements": "សមិទ្ធផលរដ្ឋាភិបាល",
+  "viewAll": "មើលទាំងអស់",
+  "noAchievementsYet": "មិនទាន់មានសមិទ្ធផល",
+  "noAchievementsDesc": "សមិទ្ធផលរដ្ឋាភិបាលនឹងបង្ហាញនៅទីនេះ",
+  
+  "peopleRequests": "សំណើរបស់ប្រជាពលរដ្ឋ",
+  "noPeopleRequests": "មិនទាន់មានសំណើ",
+  "noPeopleRequestsDesc": "សំណើរបស់ប្រជាពលរដ្ឋនឹងបង្ហាញនៅទីនេះ",
+  
+  "createRequest": "បង្កើតសំណើ",
+  "myRequests": "សំណើរបស់ខ្ញុំ",
+  "allRequests": "សំណើទាំងអស់",
+  "popularRequests": "សំណើពេញនិយម",
+  
+  "title": "ចំណងជើង",
+  "titleHint": "បញ្ចូលចំណងជើងសំណើ",
+  "titleRequired": "ត្រូវការចំណងជើង",
+  
+  "description": "ការពិពណ៌នា",
+  "descriptionHint": "ពិពណ៌នាសំណើរបស់អ្នកឱ្យបានលម្អិត...",
+  "descriptionRequired": "ត្រូវការការពិពណ៌នា",
+  
+  "category": "ប្រភេទ",
+  "selectCategory": "ជ្រើសរើសប្រភេទ",
+  "categoryRequired": "ត្រូវការប្រភេទ",
+  
+  "location": "ទីតាំង",
+  "locationHint": "បញ្ចូលទីតាំង (ជាជម្រើស)",
+  
+  "addImages": "បន្ថែមរូបភាព",
+  "addImagesHint": "ផ្ទុករូបភាពដើម្បីគាំទ្រសំណើរបស់អ្នក (ជាជម្រើស)",
+  
+  "submitRequest": "ដាក់ស្នើ",
+  "submittingRequest": "កំពុងដាក់ស្នើ...",
+  "requestSubmitted": "ដាក់ស្នើបានជោគជ័យ!",
+  "requestSubmittedDesc": "សំណើរបស់អ្នកត្រូវបានដាក់ស្នើ ហើយនឹងត្រូវបានពិនិត្យដោយរដ្ឋាភិបាល។",
+  
+  "signIn": "ចូលគណនី",
+  "signInWithEmail": "ចូលគណនីជាមួយអ៊ីមែល",
+  "signInRequired": "ត្រូវការចូលគណនី",
+  "signInToCreateRequest": "សូមចូលគណនីដើម្បីបង្កើតសំណើ",
+  "signInToViewProfile": "សូមចូលគណនីដើម្បីមើលប្រវត្តិរូប",
+  "signOut": "ចាកចេញ",
+  
+  "email": "អ៊ីមែល",
+  "emailHint": "បញ្ចូលអ៊ីមែលរបស់អ្នក",
+  "emailRequired": "ត្រូវការអ៊ីមែល",
+  "emailInvalid": "សូមបញ្ចូលអ៊ីមែលត្រឹមត្រូវ",
+  
+  "password": "លេខសម្ងាត់",
+  "passwordHint": "បញ្ចូលលេខសម្ងាត់របស់អ្នក",
+  "passwordRequired": "ត្រូវការលេខសម្ងាត់",
+  "passwordTooShort": "លេខសម្ងាត់ត្រូវតែមានយ៉ាងហោចណាស់ ៦ តួអក្សរ",
+  
+  "confirmPassword": "បញ្ជាក់លេខសម្ងាត់",
+  "passwordsNotMatch": "លេខសម្ងាត់មិនត្រូវគ្នា",
+  
+  "createAccount": "បង្កើតគណនី",
+  "dontHaveAccount": "មិនទាន់មានគណនី?",
+  "alreadyHaveAccount": "មានគណនីរួចហើយ?",
+  "signUp": "ចុះឈ្មោះ",
+  
+  "fullName": "ឈ្មោះពេញ",
+  "fullNameHint": "បញ្ចូលឈ្មោះពេញរបស់អ្នក",
+  "fullNameRequired": "ត្រូវការឈ្មោះពេញ",
+  
+  "phoneNumber": "លេខទូរស័ព្ទ",
+  "phoneNumberHint": "បញ្ចូលលេខទូរស័ព្ទរបស់អ្នក",
+  
+  "status": "ស្ថានភាព",
+  "pending": "រង់ចាំ",
+  "inProgress": "កំពុងដំណើរការ",
+  "completed": "បានបញ្ចប់",
+  "rejected": "បានបដិសេធ",
+  
+  "postedBy": "ប្រកាសដោយ",
+  "postedOn": "ប្រកាសនៅ",
+  "updatedOn": "ធ្វើបច្ចុប្បន្នភាពនៅ",
+  
+  "support": "គាំទ្រ",
+  "supports": "ការគាំទ្រ",
+  "supportThis": "គាំទ្រនេះ",
+  "unsupport": "លុបការគាំទ្រ",
+  "youSupported": "អ្នកបានគាំទ្រនេះ",
+  
+  "comments": "មតិយោបល់",
+  "addComment": "បន្ថែមមតិយោបល់...",
+  "postComment": "ប្រកាស",
+  "noComments": "មិនទាន់មានមតិយោបល់",
+  "beFirstToComment": "ធ្វើជាអ្នកមតិយោបល់ដំបូង",
+  
+  "details": "ព័ត៌មានលម្អិត",
+  "viewDetails": "មើលព័ត៌មានលម្អិត",
+  
+  "searchRequests": "ស្វែងរកសំណើ...",
+  "searchAchievements": "ស្វែងរកសមិទ្ធផល...",
+  "filter": "តម្រង",
+  "sortBy": "តម្រៀបតាម",
+  
+  "categories": "ប្រភេទ",
+  "infrastructure": "ហេដ្ឋារចនាសម្ព័ន្ធ",
+  "education": "អប់រំ",
+  "healthcare": "សុខាភិបាល",
+  "environment": "បរិស្ថាន",
+  "security": "សន្តិសុខ",
+  "economy": "សេដ្ឋកិច្ច",
+  "social": "សង្គម",
+  "other": "ផ្សេងៗ",
+  
+  "recent": "ថ្មីៗ",
+  "mostSupported": "ការគាំទ្រច្រើនបំផុត",
+  "oldest": "ចាស់បំផុត",
+  
+  "loading": "កំពុងផ្ទុក...",
+  "error": "កំហុស",
+  "retry": "ព្យាយាមម្ដងទៀត",
+  "cancel": "បោះបង់",
+  "save": "រក្សាទុក",
+  "delete": "លុប",
+  "edit": "កែប្រែ",
+  "ok": "យល់ព្រម",
+  "close": "បិទ",
+  
+  "language": "ភាសា",
+  "english": "អង់គ្លេស",
+  "khmer": "ខ្មែរ",
+  "switchLanguage": "ប្តូរភាសា",
+  
+  "settings": "ការកំណត់",
+  "aboutUs": "អំពីយើង",
+  "privacyPolicy": "គោលការណ៍ភាពឯកជន",
+  "termsOfService": "លក្ខខណ្ឌសេវាកម្ម",
+  "contactUs": "ទាក់ទងយើង",
+  
+  "darkMode": "របៀបងងឹត",
+  "lightMode": "របៀបភ្លឺ",
+  
+  "achievementDetails": "ព័ត៌មានលម្អិតសមិទ្ធផល",
+  "requestDetails": "ព័ត៌មានលម្អិតសំណើ",
+  
+  "adminPanel": "ផ្ទាំងគ្រប់គ្រង",
+  "manageAchievements": "គ្រប់គ្រងសមិទ្ធផល",
+  "manageRequests": "គ្រប់គ្រងសំណើ",
+  "manageUsers": "គ្រប់គ្រងអ្នកប្រើ",
+  
+  "addAchievement": "បន្ថែមសមិទ្ធផល",
+  "editAchievement": "កែប្រែសមិទ្ធផល",
+  "deleteAchievement": "លុបសមិទ្ធផល",
+  "achievementAdded": "បន្ថែមសមិទ្ធផលបានជោគជ័យ",
+  "achievementUpdated": "ធ្វើបច្ចុប្បន្នភាពសមិទ្ធផលបានជោគជ័យ",
+  "achievementDeleted": "លុបសមិទ្ធផលបានជោគជ័យ",
+  
+  "updateStatus": "ធ្វើបច្ចុប្បន្នភាពស្ថានភាព",
+  "statusUpdated": "ធ្វើបច្ចុប្បន្នភាពស្ថានភាពបានជោគជ័យ",
+  
+  "images": "រូបភាព",
+  "uploadImages": "ផ្ទុករូបភាព",
+  
+  "requiredField": "ត្រូវការវាលនេះ",
+  
+  "confirmDelete": "បញ្ជាក់ការលុប",
+  "confirmDeleteDesc": "តើអ្នកប្រាកដថាចង់លុបនេះ?",
+  
+  "noDataAvailable": "គ្មានទិន្នន័យ",
+  
+  "government": "រដ្ឋាភិបាល",
+  "people": "ប្រជាពលរដ្ឋ"
+}
+
